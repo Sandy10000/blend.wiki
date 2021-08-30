@@ -1,2 +1,2 @@
-![](https://Sandy10000.github.io/wiki/blend/object/pleatedskirt/pleatedskirt.png)  
-![](https://Sandy10000.github.io/wiki/blend/object/pleatedskirt/wireframe.png)
+![](https://Sandy10000.github.io/parts/image/blend/object/pleatedskirt/pleatedskirt.webp)  
+![](https://Sandy10000.github.io/parts/image/blend/object/pleatedskirt/wireframe.png)
