@@ -25,4 +25,4 @@ Material of metal parts
         Pedal, wheel, hinge: Brass  
         Pins, strings, bolts: StainlessSteel  
     
-![](https://Sandy10000.github.io/wiki/blend/object/piano.png)
+![](https://Sandy10000.github.io/parts/image/blend/object/piano.webp)
